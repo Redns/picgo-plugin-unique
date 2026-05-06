@@ -1,0 +1,30 @@
+{
+    "name": "picgo-plugin-unique",
+    "version": "0.1.0",
+    "description": "A PicGo uploader wrapper that skips duplicate image uploads and reuses cached URLs.",
+    "main": "src/index.js",
+    "publishConfig": {
+        "access": "public"
+    },
+    "homepage": "https://github.com/Redns/picgo-plugin-unique",
+    "keywords": [
+        "picgo",
+        "picgo-gui-plugin",
+        "picgo-plugin",
+        "unique",
+        "dedupe",
+        "distinct",
+        "uploader"
+    ],
+    "author": "Krins",
+    "license": "MIT",
+    "dependencies": {
+        "hash-wasm": "^4.12.0"
+    },
+    "files": [
+        "src",
+        "License",
+        "logo.png",
+        "README.md"
+    ]
+}
